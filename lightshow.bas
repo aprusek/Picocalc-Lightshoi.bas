@@ -222,7 +222,7 @@ SUB CommunicationEffect
       b%(ledIndexPair%) = mixColor%
       b%(ledIndexPair% + 1) = mixColor%
 
-      DEVICE WS2812 W, GP28, LEDCOUNT, b%()
+      DEVICE WS2812 s, GP28, LEDCOUNT, b%()
       PAUSE speed%
       IF INKEY$ <> "" THEN EXIT SUB
     NEXT brightness%
@@ -300,3 +300,4 @@ DO
       PAUSE 1000
   END SELECT
 LOOP
+
